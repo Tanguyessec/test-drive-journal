@@ -923,9 +923,12 @@ const SESSIONS = [
       {
         title: "Guest: LinkedIn, from SEO to GEO",
         points: [
-          "Cindy Leong leads LinkedIn's Scaled Agency team in APAC, helping independent agencies build skills and drive results for their clients.",
-          "LinkedIn: 1B+ members, the world's largest professional network; revenue from Talent, Marketing and Sales Solutions and Premium subscriptions.",
-          "Theme: how B2B brands stay visible when buyers search through LLMs, moving from SEO to GEO, plus LinkedIn's programmes and resources for agencies.",
+          "Cindy Leong leads LinkedIn's Scaled Agency team in APAC. Rather than selling brand by brand, her team trains independent agencies: upskilling one agency improves the LinkedIn campaigns of all its clients.",
+          "LinkedIn: 1B+ members, the world's largest professional network; four revenue lines: Talent, Marketing and Sales Solutions, and Premium subscriptions.",
+          "From SEO to GEO: search returns a list of links, a generative engine returns one answer citing only a few sources. Being one of those sources is the new battleground.",
+          "Why LinkedIn matters for AI answers: content from real, named professionals, structured company pages and profiles, and fresh posts and newsletters are strong credibility signals.",
+          "Playbook: own a few topics, activate people (executives and employees with clear profiles post regularly), publish citable content (definitions, original data, clear opinions) and keep the brand described the same way everywhere.",
+          "In class we also discussed professional networking, what posts are for and the value of a Premium membership. Resources: LinkedIn Marketing Labs (free courses), the agency programmes and Campaign Manager.",
         ],
       },
     ],
@@ -989,7 +992,7 @@ const SESSIONS = [
       {
         type: "quiz",
         title: "Audiences, AI & investment",
-        intro: "Seven questions on Session 5.",
+        intro: "Eight questions on Session 5.",
         questions: [
           {
             q: "What is the difference between a media strategy and a media plan?",
@@ -1057,6 +1060,17 @@ const SESSIONS = [
             options: ["Free rider", "Lost cause", "Star customer", "Vulnerable customer"],
             answer: 2,
             why: "She gets high value from Sephora and delivers high value back: a star customer worth prioritising.",
+          },
+          {
+            q: "Why does LinkedIn content carry weight in AI answers?",
+            options: [
+              "LinkedIn pays AI companies to cite it",
+              "It comes from named professionals, structured company pages and fresh posts",
+              "It has the most hashtags",
+              "AI engines can only read LinkedIn",
+            ],
+            answer: 1,
+            why: "Identifiable experts, consistent company information and current posts are the credibility signals generative engines look for.",
           },
         ],
       },
@@ -1133,8 +1147,11 @@ const SESSIONS = [
       {
         title: "Guest: Cape.io",
         points: [
-          "Vitaliy Che, Business Development Director at Cape.io, on “What we're seeing in APAC in 2026, and what's coming in 2027”: ground truth from the region.",
-          "Where the money goes in 2026: APAC ad spend US$276B (+5.3%, 75% digital), APAC retail media about twice the size of linear TV, and 75% of ad spend bought by algorithms by 2028.",
+          "Vitaliy Che, Business Development Director at Cape.io and APAC regional lead, on “What we're seeing in APAC in 2026, and what's coming in 2027”: ground truth from the region.",
+          "Cape.io (formerly Peach, 28 years of TV broadcast roots) is an independent campaign-automation layer between creative production (Figma, Adobe, DAMs) and media activation. It owns no ad server or media inventory and plugs into existing tools.",
+          "What it does: creative automation (one approved concept adapted to every market, language and format), delivery to 300+ broadcasters and 30+ CTV/OTT platforms, spec validation before launch, and AI compliance checks on brand and legal rules. APAC hubs in Tokyo and Sydney.",
+          "Algorithms need creative fuel: with ~75% of media bought by algorithms, creative is the main lever left. Advantage+ and PMax learn from many varied, well-built variants, not from micro-managed bids.",
+          "APAC is many markets at once (languages, local platforms, aspect ratios), and as linear TV loses ground to retail media and streaming, CTV becomes part of the digital plan. APAC ad spend 2026: US$276B, 75% digital.",
         ],
       },
     ],
@@ -1182,7 +1199,7 @@ const SESSIONS = [
       {
         type: "quiz",
         title: "Budget, measurement & mROI",
-        intro: "Seven questions on Session 6.",
+        intro: "Eight questions on Session 6.",
         questions: [
           {
             q: "In the 70/20/10 method, what is the 10% for?",
@@ -1230,6 +1247,17 @@ const SESSIONS = [
             options: ["Over-credited them ~6x", "Measured them perfectly", "Under-credited them ~6x", "Ignored them"],
             answer: 2,
             why: "Judge upper funnel with lift tests, not platform ROAS.",
+          },
+          {
+            q: "What does Cape.io do?",
+            options: [
+              "Sells TV airtime it owns",
+              "Automates, checks and delivers ads between creative teams and media platforms",
+              "Runs a social network for advertisers",
+              "Replaces Figma and Adobe",
+            ],
+            answer: 1,
+            why: "An independent automation layer: creative automation, validation and delivery to broadcasters and CTV, with no media inventory of its own.",
           },
         ],
       },
