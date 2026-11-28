@@ -1063,25 +1063,364 @@ const SESSIONS = [
     ],
   },
 
-  /* ---------------- Upcoming sessions (from the syllabus) ---------------- */
   {
     id: "session-6",
-    status: "upcoming",
-    guest: false,
-    short: "S6 · China platforms",
+    status: "done",
+    guest: true,
+    short: "S6 · Budget & Cape.io",
     number: "Session 6",
-    title: "China-Based vs Global Platforms",
-    lead: "WeChat, Weibo, Douyin and Xiaohongshu compared to global platforms.",
+    date: "20 Nov 2026",
+    title: "Budget Allocation to Maximise Impact: Measurement, KPIs & Investment Frameworks",
+    speakers: [
+      { name: "Madina Kalyayeva", role: "Lecturer" },
+      { name: "Vitaliy Che", role: "Business Development Director · Cape.io" },
+    ],
+    lead:
+      "How to split a media budget so it keeps learning: designing to learn, saturation and marginal returns, the measurement triangle (MMM, incrementality, attribution), KPI frameworks, campaign types and the 70/20/10 rule. Then Cape.io on what they see in APAC in 2026 and what is coming in 2027.",
+    stats: [
+      { value: "22%", label: "of CEOs & CFOs say the CMO gave real clarity on marketing accountabilities" },
+      { value: "70/20/10", label: "core / emerging / innovation budget split" },
+      { value: "~6x", label: "how much Meta's own reporting under-credited awareness campaigns (Haus, 640 tests)" },
+      { value: "US$5,000", label: "new minimum budget for a Google lift test (was ~US$100K)" },
+    ],
+    takeaways: [
+      {
+        title: "Design to learn, plan for saturation",
+        points: [
+          "The best media plans are hypothesis-driven experiments: which channel split, which message, which format for which audience?",
+          "Long-term incrementality: look at the marginal cost, not only the average cost per customer. Each channel reaches only part of the audience, so past a saturation point extra spend brings diminishing returns.",
+          "Balance the funnel: brand building (online video) grows the business long term, performance (paid search) grows sales short term. Don't judge everything on ROAS.",
+          "The funnel meets the algorithm: Advantage+, PMax, Smart+ and Accelerate allocate within a stage every day; you still decide the split across stages, markets and objectives.",
+        ],
+      },
+      {
+        title: "Measurement: why it matters and how",
+        points: [
+          "The CFO gap: only 22% of CEOs/CFOs say their CMO gave real clarity, 69% would remove a CMO who misses promised results, and 76% of firms do no financial modelling of marketing.",
+          "Two questions: what is the full impact of my investment (budget setting, for the CMO and CFO)? How can I best optimise it (channel and campaign tactics, for the marketing team)?",
+          "The triangle: Marketing Mix Modelling for the big picture (Google Meridian, Meta Robyn, both free), incrementality tests to prove the ad caused the sale, attribution for fast in-platform optimisation (biased to last click).",
+          "Platforms under-credit the top of the funnel (awareness ~6x, traffic ~2.4x in 640 tests). 45% of advertising's impact lifts other channels, and omnichannel plans deliver 32% higher ROI.",
+        ],
+      },
+      {
+        title: "KPIs that link media to business",
+        points: [
+          "KPI framework: funnel stage → business KPI → media KPI → optimisation metric. E.g. top of funnel: brand awareness → reach → CPM; bottom: sales uplift → purchase volume → CPA.",
+          "Classic media KPIs: reach, viewable impressions, video views, impression share (top); landing page views, completed views, engagement, open volume (middle); conversion volume and ROAS (bottom).",
+          "New in 2026: attention, incremental ROAS (revenue the ads caused), AI visibility / share of model, and predicted customer value.",
+          "Media KPIs are proxies for business KPIs: pick a few that link to the objective, not every metric on the dashboard.",
+        ],
+      },
+      {
+        title: "Campaign types: always-on, pulse, brand",
+        points: [
+          "Always-on (BAU): steady engagement through the middle and bottom of the funnel. Pulse: time-limited bursts for trends, seasons and launches. Brand: identity, emotion and long-term loyalty.",
+          "Algorithms like stability: Meta's learning phase needs ~50 optimisation events in 7 days and big edits restart it. So keep an always-on base and add pulses on top.",
+          "Know the overspend rules: Google can spend up to 2x the daily budget on a day, Meta up to 75% more (capped weekly).",
+          "Brand keeps working: brands that cut spend risked losing 15% of their business; brand messaging beat performance messaging 80% of the time.",
+        ],
+      },
+      {
+        title: "Investment frameworks",
+        points: [
+          "Logic-backed decisions rest on data, best practice, trend analysis and marketing tools (GWI, Nielsen).",
+          "Pareto 80:20 is a good lens for campaign data, but for customers it is closer to 60:20: the top 20% of buyers bring ~59% of sales, so light buyers, reach and brand still matter.",
+          "Directional insight when there is no history: market trends (Google Trends), competitor activity (Meta Ad Library, Google Ads Transparency Center) and comparable activity. Treat AI output as a hypothesis, then run a small, time-boxed test.",
+          "70/20/10: 70% on proven core strategies, 20% on emerging opportunities, 10% on innovation where the goal is learning. Portfolio approach: diversify, assess risk, monitor, rebalance.",
+          "Plan for the next dollar: marginal ROI shows what extra money will do. Channel A (ROI 4.0, mROI 1.2) vs B (ROI 2.5, mROI 2.8): the next S$10,000 goes to B, until mROIs are equal.",
+        ],
+      },
+      {
+        title: "Guest: Cape.io",
+        points: [
+          "Vitaliy Che, Business Development Director at Cape.io, on “What we're seeing in APAC in 2026, and what's coming in 2027”: ground truth from the region.",
+          "Where the money goes in 2026: APAC ad spend US$276B (+5.3%, 75% digital), APAC retail media about twice the size of linear TV, and 75% of ad spend bought by algorithms by 2028.",
+        ],
+      },
+    ],
+    reflection:
+      "The marginal ROI example changed how I read a media report. A channel with a great average ROI can be the worst place for the next dollar if it is already saturated. It links to the idea that platforms grade their own homework: the AI optimises inside its walls, so a lift test or an MMM is what tells you where to move the money. For our project, I want to apply 70/20/10 to the US$100,000 budget and show one test with a hypothesis, a spend cap and a decision date.",
+    games: [
+      {
+        type: "sort",
+        title: "Which funnel stage?",
+        intro: "The common media KPIs from the slides. Tap a KPI, then tap its stage of the funnel.",
+        buckets: [
+          { id: "top", name: "Top of funnel", desc: "Awareness" },
+          { id: "mid", name: "Middle of funnel", desc: "Consideration" },
+          { id: "bot", name: "Bottom of funnel", desc: "Conversion" },
+        ],
+        items: [
+          { label: "Reach", bucket: "top" },
+          { label: "Viewable impressions", bucket: "top" },
+          { label: "Impression share", bucket: "top" },
+          { label: "Landing page views", bucket: "mid" },
+          { label: "Completed video views", bucket: "mid" },
+          { label: "Engagement", bucket: "mid" },
+          { label: "Conversion volume", bucket: "bot" },
+          { label: "Return on ad spend (ROAS)", bucket: "bot" },
+        ],
+      },
+      {
+        type: "sort",
+        title: "Always-on, pulse or brand?",
+        intro: "Tap a description, then tap the campaign type it matches.",
+        buckets: [
+          { id: "bau", name: "Always-on (BAU)", desc: "Steady, mid & low funnel" },
+          { id: "pulse", name: "Pulse", desc: "Time-limited bursts" },
+          { id: "brand", name: "Brand", desc: "Identity & emotion" },
+        ],
+        items: [
+          { label: "Consistently nurtures potential customers all year", bucket: "bau" },
+          { label: "Keeps the platform AI learning with a stable budget", bucket: "bau" },
+          { label: "Capitalises on a seasonal sale or a product launch", bucket: "pulse" },
+          { label: "Uses Google campaign total budgets over a 3–90 day flight", bucket: "pulse" },
+          { label: "Builds a strong emotional connection with the audience", bucket: "brand" },
+          { label: "Differentiates the brand and reinforces its values", bucket: "brand" },
+        ],
+      },
+      {
+        type: "quiz",
+        title: "Budget, measurement & mROI",
+        intro: "Seven questions on Session 6.",
+        questions: [
+          {
+            q: "In the 70/20/10 method, what is the 10% for?",
+            options: ["Core strategies", "Emerging opportunities", "Innovation, where the goal is learning", "Agency fees"],
+            answer: 2,
+            why: "Results aren't guaranteed, but the insights can feed future strategies. The 20% tests promising options that may move to the 70%.",
+          },
+          {
+            q: "Channel A: ROI 4.0, mROI 1.2. Channel B: ROI 2.5, mROI 2.8. Where should the next S$10,000 go?",
+            options: ["Channel A, it has the best ROI", "Channel B, it has the best marginal ROI", "Split it 50/50", "Neither"],
+            answer: 1,
+            why: "Average ROI is history; mROI is what the next dollar will do. A is saturating. Shift budget until mROIs are roughly equal.",
+          },
+          {
+            q: "When is directional insight the best approach?",
+            options: [
+              "When you have years of campaign data",
+              "When there is no historical or definitive data to use",
+              "Only for TV campaigns",
+              "When the client refuses to share a budget",
+            ],
+            answer: 1,
+            why: "Learn from the patterns of similar cases, competitors and trends, then test it.",
+          },
+          {
+            q: "Which method answers “Did the ad actually cause the sale?”",
+            options: ["Last-click attribution", "Incrementality (lift) tests", "Impression share", "Pareto analysis"],
+            answer: 1,
+            why: "Lift tests compare exposed and unexposed groups. Attribution is fast but biased to the last click and the platform's own ads.",
+          },
+          {
+            q: "According to the 60/20 law, what share of sales do the heaviest 20% of buyers deliver?",
+            options: ["About 80%", "About 59%", "About 20%", "About 95%"],
+            answer: 1,
+            why: "Closer to 60:20 than 80:20 for customers, so about half of sales come from light buyers: reach and brand still matter.",
+          },
+          {
+            q: "Roughly how many optimisation events does Meta's learning phase need in 7 days?",
+            options: ["5", "50", "500", "5,000"],
+            answer: 1,
+            why: "About 50, and big edits restart it. That's why an always-on base with pulses on top works better than switching campaigns on and off.",
+          },
+          {
+            q: "In 640 independent tests, how did Meta's own reporting treat awareness campaigns?",
+            options: ["Over-credited them ~6x", "Measured them perfectly", "Under-credited them ~6x", "Ignored them"],
+            answer: 2,
+            why: "Judge upper funnel with lift tests, not platform ROAS.",
+          },
+        ],
+      },
+    ],
   },
+
   {
     id: "session-7",
-    status: "upcoming",
-    guest: true,
-    short: "S7 · Measurement",
+    status: "done",
+    guest: false,
+    short: "S7 · GEO, China & luxury",
     number: "Session 7",
-    title: "Measurement & Reporting Strategies",
-    lead: "Agency session on key metrics, tools and techniques to evaluate and optimise campaigns.",
+    date: "27 Nov 2026",
+    title: "GEO, China's Social Ecosystem & Digital Without Dilution",
+    speakers: [{ name: "Madina Kalyayeva", role: "Lecturer" }],
+    lead:
+      "Three parts: Generative Engine Optimisation (how brands get named inside AI answers), China's platforms and how they compare with the West, and how luxury brands in Asia use digital without losing exclusivity.",
+    stats: [
+      { value: "8% vs 15%", label: "click rate with vs without a Google AI summary (Pew)" },
+      { value: "~12%", label: "of URLs cited by AI assistants rank in Google's top 10" },
+      { value: "1.44BN", label: "WeChat monthly users" },
+      { value: "~70%", label: "of Xiaohongshu (RED) users search, ~800M searches a day" },
+    ],
+    takeaways: [
+      {
+        title: "GEO: from searching to asking",
+        points: [
+          "GEO = making your brand visible, accurate and recommended inside AI answers (ChatGPT, Gemini, AI Overviews & AI Mode, Perplexity, Copilot). SEO gets you listed; GEO gets you chosen.",
+          "People outsource the decision: the AI compares for them. You are either mentioned or invisible. Only ~12% of URLs cited by AI assistants rank in Google's top 10.",
+          "The 2023 Princeton & IIT Delhi paper that coined GEO: quotations (~+41%), statistics (~+30%) and cited sources lift visibility; keyword stuffing did worse than nothing. Smaller sites gain most.",
+          "Fewer clicks (8% vs 15% with an AI summary), but AI-referred visits convert 60% better. Answers change on almost every run, so track share of AI answers over many prompts, not one screenshot.",
+        ],
+      },
+      {
+        title: "The GEO playbook",
+        points: [
+          "AI picks brands from memory + live search, splits questions into sub-searches (fan-out), trusts consensus from third parties (Reddit, YouTube, LinkedIn, Wikipedia) and favours fresh, clear pages.",
+          "AI prefers brands that are clearly positioned, consistently described, repeated across sources and low in ambiguity. Validation, not reach: earned media, reviews and communities are back.",
+          "6 steps: clarify the positioning → use real audience language → make the website easy to read → answer the questions (FAQs, comparisons, stats) → strengthen off-site presence → align everywhere and keep it fresh.",
+          "Measure: share of AI answers, sentiment & accuracy, citations and AI referral traffic (GA4 “AI Assistant” channel). Tools: Profound, Semrush, Ahrefs Brand Radar, Peec AI, or a spreadsheet tracker.",
+          "Risks: AI repeats stale facts, Google now treats manipulating AI answers as spam, and no one can promise a fixed “AI ranking”.",
+        ],
+      },
+      {
+        title: "China: one job per platform",
+        points: [
+          "A separate internet (no Google, Meta, YouTube or X), super-apps, content = commerce, creators everywhere, speed, and heavy regulation. 1.125BN internet users; livestream commerce RMB5–6TN in 2025.",
+          "Xiaohongshu (RED) to discover & search · Douyin to entertain & convert · WeChat to retain & transact · Weibo to amplify & monitor · Bilibili to earn credibility · Kuaishou for trust at scale in smaller cities.",
+          "WeChat (1.44BN MAU): Official Accounts, Mini Programs, Channels, WeChat Pay, WeCom. “Private traffic”: move buyers from paid media into owned channels, then re-engage them for free.",
+          "RED: “seeding” (种草) through many authentic notes; KOCs beat celebrities. Douyin: half of sales now come from shelf and search; branded micro-dramas (KANS ~RMB6.2bn GMV in 12 months).",
+          "Rules are strategy: AI content must be labelled (Sep 2025), new livestream selling rules (Feb 2026), credentials for expert content, PIPL for data leaving China.",
+        ],
+      },
+      {
+        title: "China vs the West",
+        points: [
+          "RED vs Instagram: RED is the search engine (useful beats pretty), Instagram is the feed. WeChat vs WhatsApp: an operating system for daily life vs messaging with business features. Douyin vs TikTok: same parent, Douyin shows where TikTok is heading (search, shelf, local services).",
+          "Innovation flows both ways: TikTok Shop copies Douyin, Instagram Edits copies CapCut; Weibo and Zhihu started as China's Twitter and Quora.",
+          "When Western brands stumble (Arc'teryx, Swatch, Dolce & Gabbana): cultural fluency is risk management. Starbucks vs Luckin: digital-native, app-first models win.",
+          "For Singapore: Chinese tourists and Mandarin speakers are on RED and WeChat, and Chinese brands (Luckin, Chagee, Mixue, Pop Mart) are arriving fast.",
+        ],
+      },
+      {
+        title: "Luxury: digital without dilution",
+        points: [
+          "The paradox: luxury is rare, slow and meaningful; digital is fast, accessible and loud. Unboxings, dupes and “is it worth it?” debates make luxury more visible but less mysterious.",
+          "Exclusivity moves from scarcity of access (price, few doors) to scarcity of intimacy (known by name, co-creation, access by invitation, the craft behind the story).",
+          "In China, one client, three jobs: Douyin sparks attention → RED validates → WeChat converts and keeps the relationship. Outside China: IG as the window, TikTok for culture, YouTube for craft, LINE/Kakao for CRM.",
+          "Three ways to resolve it: Louis Vuitton (access-led: The Louis in Shanghai, booked through a WeChat mini program), Chanel (restraint-led: no online fashion sales, generous with culture), LOEWE (participation-led: visitors design their own Tool Bag on LINE).",
+        ],
+      },
+    ],
+    reflection:
+      "The link between the three parts surprised me: GEO and Xiaohongshu follow the same logic. In both cases the winner is the brand that answers real questions clearly and is validated by many independent voices, not the one that shouts loudest. China also shows that each platform does one job in the journey, which is a better way to plan than copying the same campaign everywhere. For our final project, I want to run the GEO audit from class on our brand and use it as our AI component.",
+    games: [
+      {
+        type: "sort",
+        title: "One job per platform",
+        intro: "Tap a feature, then tap the Chinese platform it belongs to.",
+        buckets: [
+          { id: "red", name: "Xiaohongshu", desc: "Discover & search" },
+          { id: "douyin", name: "Douyin", desc: "Entertain & convert" },
+          { id: "wechat", name: "WeChat", desc: "Retain & transact" },
+          { id: "weibo", name: "Weibo", desc: "Amplify & monitor" },
+          { id: "bili", name: "Bilibili", desc: "Earn credibility" },
+          { id: "kuai", name: "Kuaishou", desc: "Trust at scale" },
+        ],
+        items: [
+          { label: "Pugongying creator marketplace", bucket: "red" },
+          { label: "“Seeding” (种草) through notes", bucket: "red" },
+          { label: "Ocean Engine & Qianchuan ads", bucket: "douyin" },
+          { label: "Shelf commerce & branded micro-dramas", bucket: "douyin" },
+          { label: "Mini Programs & WeCom", bucket: "wechat" },
+          { label: "“Send a gift” and Official Accounts", bucket: "wechat" },
+          { label: "Hot Search (热搜) & Super Topics", bucket: "weibo" },
+          { label: "Danmaku comments & UP主 creators", bucket: "bili" },
+          { label: "“Lao tie” (old friend) livestream selling", bucket: "kuai" },
+        ],
+      },
+      {
+        type: "order",
+        title: "The GEO playbook",
+        intro: "Put the six steps of the GEO playbook in order.",
+        steps: [
+          "Clarify the positioning",
+          "Use real audience language",
+          "Make the website easy to read",
+          "Answer the questions (FAQs, comparisons, stats)",
+          "Strengthen off-site presence",
+          "Align everywhere and keep it fresh",
+        ],
+      },
+      {
+        type: "quiz",
+        title: "GEO, China & luxury",
+        intro: "Eight questions on Session 7.",
+        questions: [
+          {
+            q: "Which tactics lifted visibility in AI answers in the original GEO study?",
+            options: [
+              "Keyword stuffing",
+              "Quotations, statistics and cited sources",
+              "Longer meta descriptions",
+              "More backlinks only",
+            ],
+            answer: 1,
+            why: "Quotations ~+41%, statistics ~+30%, cited sources 30–40%. Keyword stuffing did worse than doing nothing.",
+          },
+          {
+            q: "What is the unit of success in GEO?",
+            options: ["A #1 ranking on Google", "A mention or recommendation inside the AI answer", "Number of backlinks", "Page load speed"],
+            answer: 1,
+            why: "SEO gets you listed; GEO gets you chosen. You are either mentioned or invisible.",
+          },
+          {
+            q: "Why should you track AI visibility across many runs, not one screenshot?",
+            options: [
+              "AI answers never mention brands",
+              "The same prompt returns the same brand list less than 1 time in 100",
+              "Screenshots are illegal",
+              "AI answers are always identical",
+            ],
+            answer: 1,
+            why: "Answers change from run to run and model to model, so measure share of AI answers over many prompts.",
+          },
+          {
+            q: "Does Google say you need an llms.txt file to appear in AI search?",
+            options: ["Yes, it is mandatory", "No, no special files or markup are needed", "Only for e-commerce", "Only in Singapore"],
+            answer: 1,
+            why: "Google says no AI system currently uses llms.txt; good SEO basics remain the foundation.",
+          },
+          {
+            q: "A luxury watch brand wants to keep VIC clients engaged between boutique visits in China. Which platform leads?",
+            options: ["Weibo", "Douyin", "WeChat", "Kuaishou"],
+            answer: 2,
+            why: "WeChat is the relationship: Official Account, mini program and private chats with client advisors.",
+          },
+          {
+            q: "What does “private traffic” mean in China?",
+            options: [
+              "Hidden ads",
+              "Moving buyers into owned channels (Official Account, WeCom groups, mini-program) to re-engage them for free",
+              "Paid search on Baidu",
+              "VPN usage",
+            ],
+            answer: 1,
+            why: "It protects brands from rising traffic costs and from depending on one star host.",
+          },
+          {
+            q: "On Xiaohongshu, whose posts do users trust most (Singapore/HK sample)?",
+            options: ["Brand accounts", "Celebrities", "Other users' posts", "Government accounts"],
+            answer: 2,
+            why: "46.6% trust users' posts vs 22.9% for brand accounts, which is why KOCs and seeding work.",
+          },
+          {
+            q: "Which strategy did Chanel use to protect exclusivity?",
+            options: [
+              "Access-led: book everything through a mini program",
+              "Restraint-led: no online fashion sales, generous with culture",
+              "Participation-led: customers design their own bag",
+              "Discount livestreams",
+            ],
+            answer: 1,
+            why: "Chanel restricts the product but is generous with culture, e.g. Espace Gabrielle Chanel in Shanghai.",
+          },
+        ],
+      },
+    ],
   },
+
+  /* ---------------- Upcoming sessions (from the syllabus) ---------------- */
   {
     id: "session-8",
     status: "upcoming",
@@ -1210,7 +1549,7 @@ function renderHome() {
       el("div", { class: "card" },
         el("h3", {}, "Guest speakers & partners this term"),
         el("p", { style: "color:var(--muted);margin:0" },
-          "LaunchLab (Yibo, Nirvan, Rishabh) · Nick Goh (Yellow Pages Singapore & YP Academy) · Cindy Leong (LinkedIn) · CPXi Asia · Mujo AI · Cape.io · Media Publishares · M&C Saatchi Performance · platform partners Google, YouTube, TikTok, Pinterest, Meta and LinkedIn.")
+          "LaunchLab (Yibo, Nirvan, Rishabh) · Nick Goh (Yellow Pages Singapore & YP Academy) · Cindy Leong (LinkedIn) · CPXi Asia · Mujo AI · Vitaliy Che (Cape.io) · Media Publishares · M&C Saatchi Performance · platform partners Google, YouTube, TikTok, Pinterest, Meta and LinkedIn.")
       )
     )
   );
