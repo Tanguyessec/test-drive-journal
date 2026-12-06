@@ -866,12 +866,12 @@ const SESSIONS = [
     title: "Audience Insights, Investment Principles & LinkedIn in the Era of LLMs",
     speakers: [
       { name: "Madina Kalyayeva", role: "Lecturer" },
-      { name: "Cindy Leong", role: "Head of Scaled Agency Development, APAC · LinkedIn" },
+      { name: "Cindy Leong", role: "Head of Scaled Agency Growth, APAC · LinkedIn Marketing Solutions" },
     ],
     lead:
-      "How a media planner goes from the brief to the plan: understanding the audience (insights vs size), the free and paid tools to do it, what AI changes in research and audience sizing, and the principles behind investment decisions. Then a guest session with LinkedIn on moving from SEO to GEO.",
+      "How a media planner goes from the brief to the plan: understanding the audience (insights vs size), the free and paid tools to do it, what AI changes in research and audience sizing, and the principles behind investment decisions. Then LinkedIn's Cindy Leong on “Connect & Influence”: B2B audiences, brand building and how to be cited in AI answers.",
     stats: [
-      { value: "1B+", label: "LinkedIn members worldwide, incl. executives from every Fortune 500 company" },
+      { value: "1.3B+", label: "LinkedIn members worldwide: 427M+ in APAC, 5.5M in Singapore" },
       { value: "300 / 50k+", label: "LinkedIn audience: minimum to serve / recommended size" },
       { value: "30 → 3 days", label: "Aveeno's strategy brief with synthetic audiences" },
       { value: "10–20%", label: "max share of synthetic respondents in a sample" },
@@ -921,14 +921,25 @@ const SESSIONS = [
         ],
       },
       {
-        title: "Guest: LinkedIn, from SEO to GEO",
+        title: "Guest: LinkedIn, the ecosystem & B2B audiences",
         points: [
-          "Cindy Leong leads LinkedIn's Scaled Agency team in APAC. Rather than selling brand by brand, her team trains independent agencies: upskilling one agency improves the LinkedIn campaigns of all its clients.",
-          "LinkedIn: 1B+ members, the world's largest professional network; four revenue lines: Talent, Marketing and Sales Solutions, and Premium subscriptions.",
-          "From SEO to GEO: search returns a list of links, a generative engine returns one answer citing only a few sources. Being one of those sources is the new battleground.",
-          "Why LinkedIn matters for AI answers: content from real, named professionals, structured company pages and profiles, and fresh posts and newsletters are strong credibility signals.",
-          "Playbook: own a few topics, activate people (executives and employees with clear profiles post regularly), publish citable content (definitions, original data, clear opinions) and keep the brand described the same way everywhere.",
-          "In class we also discussed professional networking, what posts are for and the value of a Premium membership. Resources: LinkedIn Marketing Labs (free courses), the agency programmes and Campaign Manager.",
+          "Cindy Leong (Head of Scaled Agency Growth, APAC) presented “Connect & Influence through LinkedIn”. Vision: create economic opportunity for every member of the global workforce. 1.3B+ members, 71M companies, 14M jobs, 5M+ updates a minute; 3 new members every second.",
+          "From “the job site” (pre-2017) to “the feed” (pre-2022) to “the ecosystem” today: creator content, video, live news and executive thought leadership. Four uses: hire, market, learn, sell.",
+          "Authority and trust: 130M+ decision-makers, 14M+ C-suite execs, 100M verified profiles, brand safety >99%. First-party targeting by job title, seniority, function, skills, company and industry, plus custom segments via a LinkedIn rep (e.g. HNW, ex-pats, career changers).",
+          "B2B is complex: a 10.1-month journey, buying groups of ~6 (SMB) to 20+ (enterprise), 95% of buyers not in market today, and 92% buy from their “Day One” list of ~3 brands.",
+          "Four rules: indecision is the enemy (40–60% of deals lost to it), sell buyability not capability (can I defend this decision?), reach the hidden buyers (20x more likely to be bought when the whole group knows you), let customers sell for you (peer success and recommendations beat price).",
+          "72% of B2B buyers are Millennials or Gen Z, so ungated content, video and easy comparison matter. LinkedIn also works for high-consideration B2C: 85% of HNW & UHNW investors are senior decision-makers.",
+        ],
+      },
+      {
+        title: "Guest: LinkedIn, brand visibility in AI answers",
+        points: [
+          "83% of AI-assisted searches end without a click and 94% of buying groups use LLMs before talking to sales. LLMs shape what buyers see first; LinkedIn shapes what LLMs trust: it is the #2 most cited domain across AI search, #1 for AI & data and marketing questions.",
+          "AI cites experience, expertise, authority and trust. 75% of LinkedIn citations come from individual creators, 25% from company pages; long-form articles earn 6.5x more citations than posts.",
+          "Citable content is structured and decision-oriented: 92% use clear headings, 67% include hard data; “best X” lists, comparisons and “how to choose” guides work best. 72% of cited content is original and 48% is less than 3 months old.",
+          "You don't need virality: 35% of citations come from members with under 10K followers. Best practices: articles of 800–1,200 words, posts of 200–300 words, post 2–3x a week, activate voices with 3K+ followers, aim for 10+ comments, native video with text and real voices.",
+          "Paid doesn't buy citations, it powers the loop: amplification → engagement → LLM indexing → recommendation → more discovery. Formats: boosted organic posts, Thought Leader Ads, boosted video, newsletter and article ads.",
+          "Ad formats: single image, video, carousel, Thought Leader Ads, Conversation and Message Ads (Sponsored Messaging), Connected TV and Event Ads. Learn more with the free LinkedIn Marketing Academy courses and certifications.",
         ],
       },
     ],
@@ -1074,6 +1085,59 @@ const SESSIONS = [
           },
         ],
       },
+      {
+        type: "quiz",
+        title: "LinkedIn: Connect & Influence",
+        intro: "Six questions on Cindy Leong's LinkedIn session.",
+        questions: [
+          {
+            q: "What share of B2B buyers purchase from their “Day One” list of brands?",
+            options: ["12%", "45%", "92%", "100%"],
+            answer: 2,
+            why: "Most buyers already have ~3 brands in mind before the journey starts, so being known early is decisive.",
+          },
+          {
+            q: "Why are 40–60% of B2B deals lost?",
+            options: ["To a cheaper competitor", "To indecision in the buying group", "To bad ad creative", "To slow websites"],
+            answer: 1,
+            why: "Fear of messing up beats fear of missing out: sell buyability (a decision people can defend), not just capability.",
+          },
+          {
+            q: "Where do most LinkedIn citations in AI answers come from?",
+            options: ["Company Pages", "Individual creators (about 75%)", "Job posts", "Paid ads"],
+            answer: 1,
+            why: "75% of LinkedIn citations come from individual creators, 25% from company pages: activate your people.",
+          },
+          {
+            q: "Which LinkedIn format earns 6.5x more AI citations than standard posts?",
+            options: ["Polls", "Long-form articles", "Stories", "Carousel ads"],
+            answer: 1,
+            why: "Long-form articles of 800–1,200 words, structured with headings, data and comparisons, get cited most.",
+          },
+          {
+            q: "Do you need to go viral to be cited by AI?",
+            options: [
+              "Yes, only accounts with 100K+ followers are cited",
+              "No: 35% of citations come from members with under 10K followers",
+              "Only company pages are cited",
+              "Only paid posts are cited",
+            ],
+            answer: 1,
+            why: "Relevance, clarity and expertise matter more than reach alone.",
+          },
+          {
+            q: "What does paid amplification do for AI visibility?",
+            options: [
+              "It buys citations directly",
+              "Nothing at all",
+              "It powers the loop: more engagement → LLM indexing → recommendation → discovery",
+              "It removes organic posts",
+            ],
+            answer: 2,
+            why: "Paid doesn't buy citations; formats like Thought Leader Ads and boosted organic feed the signals that earn them.",
+          },
+        ],
+      },
     ],
   },
 
@@ -1087,10 +1151,10 @@ const SESSIONS = [
     title: "Budget Allocation to Maximise Impact: Measurement, KPIs & Investment Frameworks",
     speakers: [
       { name: "Madina Kalyayeva", role: "Lecturer" },
-      { name: "Vitaliy Che", role: "Business Development Director · Cape.io" },
+      { name: "Vitaliy Nechaev", role: "Head of ASEAN · Cape.io" },
     ],
     lead:
-      "How to split a media budget so it keeps learning: designing to learn, saturation and marginal returns, the measurement triangle (MMM, incrementality, attribution), KPI frameworks, campaign types and the 70/20/10 rule. Then Cape.io on what they see in APAC in 2026 and what is coming in 2027.",
+      "How to split a media budget so it keeps learning: designing to learn, saturation and marginal returns, the measurement triangle (MMM, incrementality, attribution), KPI frameworks, campaign types and the 70/20/10 rule. Then Vitaliy Nechaev (Cape.io) on career lessons from Asia and scaling creative with automation.",
     stats: [
       { value: "22%", label: "of CEOs & CFOs say the CMO gave real clarity on marketing accountabilities" },
       { value: "70/20/10", label: "core / emerging / innovation budget split" },
@@ -1145,13 +1209,22 @@ const SESSIONS = [
         ],
       },
       {
-        title: "Guest: Cape.io",
+        title: "Guest: Cape.io, career lessons from Asia",
         points: [
-          "Vitaliy Che, Business Development Director at Cape.io and APAC regional lead, on “What we're seeing in APAC in 2026, and what's coming in 2027”: ground truth from the region.",
-          "Cape.io (formerly Peach, 28 years of TV broadcast roots) is an independent campaign-automation layer between creative production (Figma, Adobe, DAMs) and media activation. It owns no ad server or media inventory and plugs into existing tools.",
-          "What it does: creative automation (one approved concept adapted to every market, language and format), delivery to 300+ broadcasters and 30+ CTV/OTT platforms, spec validation before launch, and AI compliance checks on brand and legal rules. APAC hubs in Tokyo and Sydney.",
-          "Algorithms need creative fuel: with ~75% of media bought by algorithms, creative is the main lever left. Advantage+ and PMax learn from many varied, well-built variants, not from micro-managed bids.",
-          "APAC is many markets at once (languages, local platforms, aspect ratios), and as linear TV loses ground to retail media and streaming, CTV becomes part of the digital plan. APAC ad spend 2026: US$276B, 75% digital.",
+          "Vitaliy Nechaev, Head of ASEAN at Cape.io, on “What we're seeing in 2026 and what is coming in 2027”. He opened with his own story, from Microsoft and Xerox to building his network in Asia.",
+          "Your network is the only asset that follows you from job to job: count the coffee meetings, dinners and flights (cf. Keith Ferrazzi's “Never Eat Alone”). His projection was US$1.0M, the real number US$11.5M.",
+          "Market rules change every 10 years; “5 years = 5 jobs = 5x the salary”. To stay in Singapore, know the salary bar (about S$7,010–11,014 a month at 25 for Employment Pass points). When you are young, be in Asia.",
+          "Go where competition is thin, not where the crowd already is. Starting a business takes time: first contact (Jun 2027) → purchase order of US$100,000 (Jan 2028) → invoice (Mar 2028) → cash in (Jun 2028).",
+        ],
+      },
+      {
+        title: "Guest: Cape.io, creative at scale",
+        points: [
+          "Great ideas need scale to succeed. Cape.io is one unified marketing platform: plan the campaign → create interactive templates in Cape's Creative Command Centre → hyper-personalise (geo-targeting, prices, available seats) → publish to Meta, TikTok, Google and X → monitor and A/B test (impressions, clicks, CTR, engagement).",
+          "Results: −70% manual work in ad production through automation and +30% ad performance because teams spend their time on strategy, design and messaging instead of execution.",
+          "Creative studio: build once, scale endlessly across every channel. Feed-powered creative connects live data (products, inventory, pricing, locations) so ads update automatically and stay on-brand.",
+          "Creative versioning: tailor offers (deadlines, legal lines), refresh product details and prices, adapt brand themes, and localise languages and promotions so global campaigns feel local.",
+          "Cape.io (formerly Peach) plugs into existing tools and delivers to 300+ broadcasters and 30+ CTV/OTT platforms. He ended with a live demo, a partner session with Chimera Creatives, and an offer: send him a one-slide ASEAN go-to-market vision for a Cape.io internship in 2027.",
         ],
       },
     ],
@@ -1258,6 +1331,53 @@ const SESSIONS = [
             ],
             answer: 1,
             why: "An independent automation layer: creative automation, validation and delivery to broadcasters and CTV, with no media inventory of its own.",
+          },
+        ],
+      },
+      {
+        type: "quiz",
+        title: "Vitaliy's lessons & Cape.io",
+        intro: "Five questions on the Cape.io session.",
+        questions: [
+          {
+            q: "According to Vitaliy, what is the only asset that follows you from job to job?",
+            options: ["Your title", "Your network", "Your salary", "Your laptop"],
+            answer: 1,
+            why: "Coffee meetings, dinners and flights build the network that keeps paying off across jobs.",
+          },
+          {
+            q: "Where should you go, according to his advice?",
+            options: [
+              "Where the crowd already is",
+              "Where competition is thin",
+              "Wherever salaries are highest today",
+              "Only to head offices in Europe",
+            ],
+            answer: 1,
+            why: "Go where competition is thin, not where the crowd already is, and when you are young, be in Asia.",
+          },
+          {
+            q: "In his business example, how long from first contact to cash in?",
+            options: ["One week", "One month", "About one year", "Five years"],
+            answer: 2,
+            why: "First contact Jun 2027 → PO Jan 2028 → invoice Mar 2028 → +US$100,000 in Jun 2028.",
+          },
+          {
+            q: "What results does Cape.io claim from automating ad production?",
+            options: ["−70% manual work, +30% ad performance", "+70% media cost", "−30% reach", "No change"],
+            answer: 0,
+            why: "Less repetitive production work frees time for strategy, design and messaging, which improves creative quality.",
+          },
+          {
+            q: "What is “feed-powered creative”?",
+            options: [
+              "Ads only shown in the news feed",
+              "Creative connected to live data (products, stock, prices, locations) that updates automatically",
+              "Buying media through RSS",
+              "Posting the same ad everywhere",
+            ],
+            answer: 1,
+            why: "Live data keeps every variation current and relevant at scale while staying on-brand.",
           },
         ],
       },
@@ -1577,7 +1697,7 @@ function renderHome() {
       el("div", { class: "card" },
         el("h3", {}, "Guest speakers & partners this term"),
         el("p", { style: "color:var(--muted);margin:0" },
-          "LaunchLab (Yibo, Nirvan, Rishabh) · Nick Goh (Yellow Pages Singapore & YP Academy) · Cindy Leong (LinkedIn) · CPXi Asia · Mujo AI · Vitaliy Che (Cape.io) · Media Publishares · M&C Saatchi Performance · platform partners Google, YouTube, TikTok, Pinterest, Meta and LinkedIn.")
+          "LaunchLab (Yibo, Nirvan, Rishabh) · Nick Goh (Yellow Pages Singapore & YP Academy) · Cindy Leong (LinkedIn) · CPXi Asia · Mujo AI · Vitaliy Nechaev (Cape.io) · Media Publishares · M&C Saatchi Performance · platform partners Google, YouTube, TikTok, Pinterest, Meta and LinkedIn.")
       )
     )
   );
