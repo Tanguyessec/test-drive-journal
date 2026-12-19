@@ -12,7 +12,7 @@ const CONFIG = {
   course: "Digital Platforms Test Drive",
   school: "ESSEC Business School · MSc Marketing Management & Digital",
   lecturer: "Madina Kalyayeva",
-  term: "October 2026",
+  term: "Oct – Dec 2026",
 };
 
 /* ---------------- Game definitions ----------------
@@ -1568,24 +1568,223 @@ const SESSIONS = [
     ],
   },
 
-  /* ---------------- Upcoming sessions (from the syllabus) ---------------- */
   {
     id: "session-8",
-    status: "upcoming",
-    guest: true,
-    short: "S8 · Google / YouTube",
+    status: "done",
+    guest: false,
+    short: "S8 · China pt 2 & luxury",
     number: "Session 8",
-    title: "Google's Value for Brand Building: YouTube & Gemini",
-    lead: "Content, reach and engagement on YouTube and Gemini.",
-  },
-  {
-    id: "session-9",
-    status: "upcoming",
-    guest: true,
-    short: "S9 · Cases & Pinterest",
-    number: "Session 9",
-    title: "Multi-Platform Case Studies & Pinterest",
-    lead: "Case studies and demos on successful campaigns, plus Pinterest ads, performance and content.",
+    date: "4 Dec 2026",
+    title: "China's Social Ecosystem (Part 2) & Digital Without Dilution",
+    speakers: [{ name: "Madina Kalyayeva", role: "Lecturer" }],
+    lead:
+      "The last session. First, the rest of China's ecosystem: Weibo, Bilibili, Kuaishou, search, marketplaces and AI assistants, and how a foreign brand actually gets in. Then a deeper look at luxury: why digital doesn't have to dilute exclusivity, how the Asian luxury consumer behaves online, and how Louis Vuitton, Chanel and LOEWE solve the paradox.",
+    stats: [
+      { value: "561M", label: "Weibo monthly users, China's public square" },
+      { value: "797M", label: "Kuaishou monthly users, 58% in tier-3 and smaller cities" },
+      { value: "−30%", label: "Gucci's price cut on a small bag in France (€3,500 → €2,450)" },
+      { value: "~340M", label: "luxury consumers in 2025, down from ~400M in 2022" },
+    ],
+    takeaways: [
+      {
+        title: "Weibo: China's public square",
+        points: [
+          "The closest thing to X: news breaks, celebrities talk to fans, and brands get noticed or criticised in public. Hot Search (热搜) is the national trending list, watched and regulated by the authorities; Super Topics (超话) host fan communities.",
+          "561M monthly and 254M daily users (down ~3–5% a year), US$381M ad revenue in Q2 2026. AI-made creative was 50% of feed-ad spend in June 2026; Zhisou AI search tests DeepSeek models.",
+          "Users' IP location is shown and large accounts must use real names. Celebrity marketing is still its strength (Wang Lao Ji × Erling Haaland: 5BN+ topic reads).",
+          "Best for launches, ambassador campaigns, big cultural moments and social listening. Watch out: an ambassador scandal becomes your scandal and crises spread in hours, so monitor Weibo even if you don't advertise there.",
+        ],
+      },
+      {
+        title: "Bilibili & Kuaishou",
+        points: [
+          "Bilibili: Gen Z's long-form community. 371M monthly users, average age 26.5, 113 minutes a day, +28% ad growth (14 quarters in a row of 20%+). Expert UP主 creators and “danmaku” comments flying across the video.",
+          "Bilibili is best for gaming, tech, education, anime and culture. Earn the community before you sell: sponsor creators, don't interrupt them.",
+          "Kuaishou: trust-based commerce at scale. 797M monthly users, 58% in tier-3 and smaller cities, RMB1.6TN e-commerce GMV in 2025 through “lao tie” (old friend) selling, and Kling, a world-class AI video tool (RMB850M+ revenue in Q2 2026).",
+          "Kuaishou is best for reaching China beyond the big cities: value-led categories, FMCG, agriculture and local brands. The tone is community and trust, not polish.",
+        ],
+      },
+      {
+        title: "The rest of the ecosystem & how foreign brands get in",
+        points: [
+          "Baidu (search, ~640M app users; classic search ads −19% as AI becomes half of core revenue), Zhihu (China's Quora), Taobao & Tmall (Tmall for brand flagship stores), JD.com (electronics and authenticity), Pinduoduo (value and group buying, owner of Temu).",
+          "AI assistants are a new starting point for purchase research: Doubao (~382M), Qwen (~167M) and DeepSeek (~130M) monthly users; 250M people have tried agentic shopping in Alibaba's Qwen app.",
+          "Entry routes: a verified WeChat Service Account (US$99/year), a RED Professional Account (CNY600/year; Juguang ads need a Chinese entity or agency), Tmall Global by invitation through a Tmall Partner agency, Douyin Global with a mainland agent. Cross-border limits: RMB5,000 per purchase and RMB26,000 a year.",
+          "The usual route: test cross-border with a Tmall Partner and RED seeding → prove demand → set up a local entity for full advertising and CRM.",
+          "Six takeaways: one job per platform, content is the store, own the relationship, peers beat polish, AI is already inside the apps, compliance is strategy.",
+        ],
+      },
+      {
+        title: "Luxury in 2026: a market signal",
+        points: [
+          "Gucci cut prices by up to 30% after 13 quarters of falling sales. Afford it ≠ want it: about a third of aspirational luxury consumers (BCG) paused spending, moving money to investments, wellness and experiences.",
+          "The luxury market (€1,443bn) was flat in 2025, personal luxury goods €358bn (−2%). Experiences grow ~1.5x faster than goods; fewer, bigger clients (big spenders drive ~46–47% of personal luxury).",
+          "About half of luxury consumers already use AI: 1 in 4 for discovery, 2 in 3 to compare products.",
+          "Social media made luxury more visible but less mysterious: unboxings, dupes filmed side by side and “is it worth it?” debates. Visibility can create desire, but not attachment, and trust moves from the brand to its influencers.",
+        ],
+      },
+      {
+        title: "New exclusivity & the Sentient Consumer",
+        points: [
+          "Luxury DNA (heritage, craftsmanship, exclusivity, timelessness) meets digital DNA (speed, accessibility, entertainment, mass reach). How do you stay rare, slow and meaningful when platforms reward fast, frequent and loud?",
+          "Digital only contradicts exclusivity if exclusivity means keeping people out. Old exclusivity = scarcity of access (price, few doors, you had to be there). New exclusivity = scarcity of intimacy (known by name, co-creation, access by invitation, seen by the right people, the craft behind the story).",
+          "Digital ≠ disposable: the more a luxury brand blends into the platform norm, the more its equity is diluted.",
+          "WGSN's Sentient Consumer is fluent in algorithms, so convenience no longer impresses. Three responses: frictionless ≠ memorable (add meaningful friction: the appointment, the wait, the ritual), design for the senses, and show the craft behind the story (Prada's hand-drawn campaign was praised; Dior faced backlash over automation).",
+        ],
+      },
+      {
+        title: "The Asian luxury consumer & the platform role map",
+        points: [
+          "Super-app native (WeChat, LINE, KakaoTalk), social-first discovery through creators, peer trust over brand voice (KOLs and KOCs), local pride with global prestige, experience as status (the check-in photo is the new logo), and Southeast Asia rising (480M+ social media users).",
+          "China: one client, three jobs. Douyin is the stage (reach & desire), RedNote the proof (discovery & validation), WeChat the relationship (CRM & conversion).",
+          "Exclusivity risk by platform: high for TikTok (looking like a mass brand) and Douyin (live-commerce price pressure); medium for Instagram (template sameness) and RedNote (dupes); low for YouTube (craft, but little reach without spend), WeChat and LINE/Kakao (risk: over-messaging top clients).",
+          "Cases: Louis Vuitton is access-led (The Louis in Shanghai, booked through a WeChat mini program: digital manages access, real life creates desire, social amplifies). Chanel is restraint-led (no fashion e-commerce, generous with culture). LOEWE is participation-led (Crafted World in Tokyo: visitors design their own Tool Bag on LINE).",
+          "Four takeaways: digital ≠ dilution, one job per platform, open content with gated access, and human craft wins.",
+        ],
+      },
+    ],
+    reflection:
+      "This last session tied the course together for me. The China half showed that the same rule applies everywhere: give each platform one job and design the journey, not the post. The luxury half was the most interesting idea of the term: exclusivity is no longer about keeping people out, but about making the right people feel known. Open content and gated access is a strategy I could use for any premium brand, not only luxury. And the Gucci price cut is a good reminder that visibility on social media is not the same as desire.",
+    games: [
+      {
+        type: "sort",
+        title: "Old or new exclusivity?",
+        intro: "Tap a description, then tap the kind of exclusivity it belongs to.",
+        buckets: [
+          { id: "old", name: "Scarcity of access", desc: "Old exclusivity" },
+          { id: "new", name: "Scarcity of intimacy", desc: "New exclusivity" },
+        ],
+        items: [
+          { label: "Price: few can afford it", bucket: "old" },
+          { label: "Distribution: few doors, no e-commerce", bucket: "old" },
+          { label: "Information: you had to be there to know", bucket: "old" },
+          { label: "Relationship: known by name, not by segment", bucket: "new" },
+          { label: "Participation: co-create, personalise, belong", bucket: "new" },
+          { label: "Access by invitation or appointment, not price alone", bucket: "new" },
+          { label: "Story: the craft behind the product", bucket: "new" },
+        ],
+      },
+      {
+        type: "sort",
+        title: "Exclusivity risk by platform",
+        intro: "From the platform role map: how risky is each platform for a luxury brand's exclusivity?",
+        buckets: [
+          { id: "high", name: "High risk", desc: "Can look mass" },
+          { id: "med", name: "Medium risk", desc: "Watch the details" },
+          { id: "low", name: "Low risk", desc: "Protects exclusivity" },
+        ],
+        items: [
+          { label: "TikTok: culture & Gen Z", bucket: "high" },
+          { label: "Douyin: attention & live commerce", bucket: "high" },
+          { label: "Instagram: the brand window", bucket: "med" },
+          { label: "RedNote: proof & search", bucket: "med" },
+          { label: "YouTube: depth & craft", bucket: "low" },
+          { label: "WeChat: relationship & access", bucket: "low" },
+          { label: "LINE / Kakao: CRM outside China", bucket: "low" },
+        ],
+      },
+      {
+        type: "quiz",
+        title: "Quick check: which platform leads?",
+        intro: "The class exercise from the slides. Pick the platform you would lead with, using “one job per platform”.",
+        questions: [
+          {
+            q: "A French skincare brand wants young urban women in Shanghai to discover and trust a new serum.",
+            options: ["Kuaishou", "Xiaohongshu (RED)", "Weibo", "Bilibili"],
+            answer: 1,
+            why: "RED is the search engine of taste: notes and KOC reviews build discovery and trust before purchase.",
+          },
+          {
+            q: "A luxury watch brand wants to keep VIC clients engaged between boutique visits.",
+            options: ["Douyin", "Weibo", "WeChat", "Kuaishou"],
+            answer: 2,
+            why: "WeChat is the relationship: mini program, appointments and 1:1 chats with client advisors.",
+          },
+          {
+            q: "A snack brand wants to sell 1 million packs in 1 week across China.",
+            options: ["Douyin", "Zhihu", "Bilibili", "WeChat"],
+            answer: 0,
+            why: "Douyin entertains and converts at scale: short video and livestream with one-tap purchase. Kuaishou can support it beyond the big cities.",
+          },
+          {
+            q: "A sportswear brand wants to ride the national mood during the Olympics.",
+            options: ["Weibo", "RED", "Kuaishou", "Baidu"],
+            answer: 0,
+            why: "Weibo amplifies big cultural moments: Hot Search, Super Topics and athlete fandoms.",
+          },
+          {
+            q: "A game studio wants to build a loyal community 2 years before launch.",
+            options: ["Weibo", "Bilibili", "Kuaishou", "Tmall"],
+            answer: 1,
+            why: "Bilibili is Gen Z's long-form community for gaming and culture: earn respect with UP主 creators before you sell.",
+          },
+        ],
+      },
+      {
+        type: "quiz",
+        title: "China pt 2 & luxury",
+        intro: "Seven questions on Session 8.",
+        questions: [
+          {
+            q: "Which platform shows each user's IP location and requires real names for large accounts?",
+            options: ["Bilibili", "Weibo", "Kuaishou", "Pinduoduo"],
+            answer: 1,
+            why: "Weibo has shown IP locations since 2022, and its Hot Search list is closely regulated.",
+          },
+          {
+            q: "Where do 58% of Kuaishou's users live?",
+            options: ["Shanghai and Beijing", "Overseas", "Tier-3 and smaller cities", "Hong Kong"],
+            answer: 2,
+            why: "Kuaishou reaches China beyond the big cities, with commerce built on trust in the host (“lao tie”).",
+          },
+          {
+            q: "What is the usual route for a foreign brand entering China?",
+            options: [
+              "Open a local entity on day one",
+              "Test cross-border with a Tmall Partner and RED seeding, prove demand, then set up a local entity",
+              "Only use Weibo ads",
+              "Sell only through Temu",
+            ],
+            answer: 1,
+            why: "Cross-border lets you test demand first; full advertising and CRM need a local entity.",
+          },
+          {
+            q: "Why did the slides open the luxury part with Gucci?",
+            options: [
+              "Gucci launched on Douyin",
+              "Gucci cut prices by up to 30% after 13 quarters of falling sales",
+              "Gucci stopped selling bags",
+              "Gucci bought Kering",
+            ],
+            answer: 1,
+            why: "Afford it ≠ want it: clients with money are asking whether the value is still there.",
+          },
+          {
+            q: "What is “new exclusivity” according to the session?",
+            options: ["Scarcity of access", "Scarcity of intimacy", "Higher prices", "No social media at all"],
+            answer: 1,
+            why: "Being known by name, co-creating and getting access by invitation: digital can deepen this instead of diluting it.",
+          },
+          {
+            q: "What does the “Sentient Consumer” (WGSN) mean for luxury online?",
+            options: [
+              "Make every journey as fast as possible",
+              "Add meaningful friction, design for the senses and show the craft",
+              "Automate all content",
+              "Post more often",
+            ],
+            answer: 1,
+            why: "Frictionless ≠ memorable; Dior faced backlash for automation while Prada's hand-drawn campaign was praised.",
+          },
+          {
+            q: "In China, which platform is “the proof” in the luxury journey?",
+            options: ["WeChat", "Douyin", "RedNote (Xiaohongshu)", "Weibo"],
+            answer: 2,
+            why: "Douyin sparks attention, RedNote validates with notes and check-ins, WeChat converts and keeps the relationship.",
+          },
+        ],
+      },
+    ],
   },
 ];
 
@@ -1678,26 +1877,28 @@ function renderHome() {
     el("section", { class: "hero" },
       el("h1", {}, "Test Drive Journal"),
       el("p", {},
-        `My learning log for ${CONFIG.course} with ${CONFIG.lecturer}. One tab per session and guest speaker, each with what I learned and a short game to lock it in.`),
+        `My learning log for ${CONFIG.course} with ${CONFIG.lecturer}, from the first session to the last. One tab per session and guest speaker, each with what I learned and a short game to lock it in.`),
       el("div", { class: "meta" },
         el("span", { class: "chip" }, `${done.length} sessions logged`),
         el("span", { class: "chip" }, `${guests.length} guest & agency sessions`),
         el("span", { class: "chip" }, CONFIG.term),
       )
     ),
-    el("div", { class: "section-head" }, el("h2", {}, "Sessions so far")),
+    el("div", { class: "section-head" },
+      el("h2", {}, upcoming.length ? "Sessions so far" : "All sessions"),
+      upcoming.length ? null : el("span", { class: "chip dark" }, "Course complete")),
     el("div", { class: "grid" }, done.map(sessionCard)),
-    el("section", { class: "section" },
+    ...(upcoming.length ? [el("section", { class: "section" },
       el("div", { class: "section-head" },
         el("h2", {}, "Coming up"),
         el("span", { class: "chip dark" }, "From the syllabus")),
       el("div", { class: "grid" }, upcoming.map(sessionCard))
-    ),
+    )] : []),
     el("section", { class: "section" },
       el("div", { class: "card" },
-        el("h3", {}, "Guest speakers & partners this term"),
+        el("h3", {}, "Guest speakers & partners"),
         el("p", { style: "color:var(--muted);margin:0" },
-          "LaunchLab (Yibo, Nirvan, Rishabh) · Nick Goh (Yellow Pages Singapore & YP Academy) · Cindy Leong (LinkedIn) · CPXi Asia · Mujo AI · Vitaliy Nechaev (Cape.io) · Media Publishares · M&C Saatchi Performance · platform partners Google, YouTube, TikTok, Pinterest, Meta and LinkedIn.")
+          "LaunchLab (Yibo, Nirvan, Rishabh) · Nick Goh (Yellow Pages Singapore & YP Academy) · Cindy Leong (LinkedIn) · Vitaliy Nechaev (Cape.io) · agency case: M&C Saatchi Performance × WWF Singapore.")
       )
     )
   );
